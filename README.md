@@ -11,6 +11,18 @@ A React movie and event ticketing interface (a BookMyShow-style clone) with two 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Amazon EKS](https://img.shields.io/badge/Amazon_EKS-FF9900?style=flat-square&logo=amazonwebservices&logoColor=white)
 
+<p>
+  <img alt="Last commit" src="https://img.shields.io/github/last-commit/RajGenStack/Deployment-of-Online-Ticketing-and-Event-Management-Application?style=flat-square&labelColor=0d1117&color=ff6b35">
+  <img alt="Top language" src="https://img.shields.io/github/languages/top/RajGenStack/Deployment-of-Online-Ticketing-and-Event-Management-Application?style=flat-square&labelColor=0d1117&color=8b949e">
+  <img alt="Repository size" src="https://img.shields.io/github/repo-size/RajGenStack/Deployment-of-Online-Ticketing-and-Event-Management-Application?style=flat-square&labelColor=0d1117&color=8b949e">
+</p>
+
+## What this demonstrates
+
+- One codebase with two delivery targets: a container on a host, and a managed Kubernetes cluster
+- Running quality and security gates before an image is ever published
+- Exposing a deployment publicly through a Kubernetes LoadBalancer service
+
 ## The application
 
 `bookmyshow-app/` is a React app with movie and event carousels on the home page, a movie details page, cinema and showtime selection, seat selection, food add-ons, an order summary, payment screens and booking history.
